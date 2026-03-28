@@ -1,0 +1,26 @@
+.card {
+    background-image: url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7");
+    text-align: center;
+    height: 100vh;
+    background-size: cover;
+}
+
+
+.main-heading {
+    color: red;
+    font-family: "Monoton";
+    font-size: 34px;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: underline;
+
+}
+
+.paragraph {
+    color: white;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-style: italic;
+    font-weight: normal;
+    text-decoration:overline;
+}
